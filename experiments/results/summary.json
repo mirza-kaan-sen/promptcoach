@@ -1,0 +1,99 @@
+{
+  "n_prompts": 30,
+  "framework_before_mean": 1.03,
+  "framework_after_mean": 4.56,
+  "quality_before_mean": 4.87,
+  "quality_after_mean": 4.67,
+  "quality_gain_mean": -0.2,
+  "improved_win_rate": 20.0,
+  "original_win_rate": 70.0,
+  "tie_rate": 10.0,
+  "iterations_mean": 1.07,
+  "iterations_counts": {
+    "1": 28,
+    "2": 2
+  },
+  "reached_threshold_pct": 100.0,
+  "dimensions": {
+    "task": {
+      "before": 1.13,
+      "after": 4.57
+    },
+    "role": {
+      "before": 1.0,
+      "after": 5.0
+    },
+    "format": {
+      "before": 1.0,
+      "after": 4.5
+    },
+    "context": {
+      "before": 1.0,
+      "after": 4.2
+    },
+    "refinement": {
+      "before": 1.0,
+      "after": 4.53
+    }
+  },
+  "by_domain": {
+    "data analysis": {
+      "framework_before": 1.02,
+      "framework_after": 4.36,
+      "quality_before": 4.92,
+      "quality_after": 4.64
+    },
+    "education": {
+      "framework_before": 1.04,
+      "framework_after": 4.54,
+      "quality_before": 4.74,
+      "quality_after": 4.72
+    },
+    "psychology": {
+      "framework_before": 1.02,
+      "framework_after": 4.78,
+      "quality_before": 4.94,
+      "quality_after": 4.64
+    }
+  },
+  "rubric": {
+    "relevance": {
+      "before": 4.97,
+      "after": 4.67
+    },
+    "specificity": {
+      "before": 4.5,
+      "after": 4.6
+    },
+    "accuracy": {
+      "before": 5.0,
+      "after": 4.97
+    },
+    "format_compliance": {
+      "before": 4.97,
+      "after": 4.63
+    },
+    "usefulness": {
+      "before": 4.9,
+      "after": 4.47
+    }
+  },
+  "techniques": {
+    "zero-shot": {
+      "quality_after": 4.87,
+      "quality_before": 5.0,
+      "win_rate": 0.0
+    },
+    "few-shot": {
+      "quality_after": 4.27,
+      "quality_before": 4.97,
+      "win_rate": 16.67
+    },
+    "chain-of-thought": {
+      "quality_after": 4.87,
+      "quality_before": 4.97,
+      "win_rate": 33.33
+    }
+  },
+  "techniques_n_prompts": 6
+}
